@@ -1,0 +1,461 @@
+/* ===== БАЗОВЫЕ СТИЛИ ===== */
+* {
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: aliceblue;
+    animation: fadeIn 0.8s ease forwards;
+    background-color: rgb(13, 13, 20);
+}
+
+/* ===== ТИПОГРАФИЯ ===== */
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Poiret One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h2 {
+    font-size: 3.2rem;
+    line-height: 3.2rem;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
+h4 {
+    font-size: 1.7rem;
+}
+
+h6 {
+    font-weight: 300;
+    font-size: .7rem;
+}
+
+p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: .3rem;
+}
+
+/* ===== ССЫЛКИ ===== */
+a,
+a:visited {
+    font-size: 1rem;
+    color: aliceblue;
+    text-decoration: none;
+    transition: all .15s ease-in-out;
+    cursor: pointer;
+}
+
+a:hover,
+a:visited:hover {
+    text-shadow: 0 0 17px rgba(240, 248, 255);
+}
+
+/* ===== КНОПКИ И ФОРМЫ ===== */
+button,
+input,
+select {
+    border: 0;
+    width: fit-content;
+    padding: .7rem 2.5rem;
+    font-size: 1rem;
+    background-color: aliceblue;
+    font-family: "Montserrat", sans-serif;
+    color: rgb(13, 13, 20);
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all .3s ease-in-out;
+}
+
+button,
+input[type="submit"] {
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    box-shadow: 0 0 17px rgba(240, 248, 255, 0.76);
+}
+
+input,
+select {
+    padding: .7rem 1.4rem;
+    width: 462px;
+    background-color: rgba(240, 248, 255, 0.452);
+    color: aliceblue;
+}
+
+option {
+    background-color: rgb(13, 13, 20);
+}
+
+::placeholder {
+    color: aliceblue;
+    opacity: .8;
+}
+
+/* ===== ШАПКА ===== */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.2rem 250px;
+    position: fixed;
+    background-color: rgb(13, 13, 20);
+    top: 0;
+    z-index: 3;
+    gap: 3rem;
+    width: 100vw;
+}
+
+.logo {
+    width: fit-content;
+    font-size: 1.7rem;
+    border-radius: 500px;
+    font-family: "Poiret One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+nav button {
+    border: 0;
+    border-radius: 30px;
+    padding: .4rem 1.5rem;
+    background-color: aliceblue;
+    text-decoration: none;
+    color: rgb(13, 13, 20);
+    font-size: 1rem;
+    font-family: "Montserrat", sans-serif;
+    transition: all .3s ease-in-out;
+}
+
+nav button:hover {
+    box-shadow: 0 0 17px rgba(240, 248, 255, 0.76);
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+html{
+    overflow-x: hidden;
+    max-width: 100%;
+    min-height: 100vh;
+}
+main {
+    overflow: hidden;
+    position: relative;
+    padding-top: 74px;
+    min-height: calc(100vh - 154px - 72px);
+}
+
+section {
+    display: flex;
+    padding: 2rem 250px;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    
+}
+
+.container {
+    max-width: 1200px;
+    background-color: rgb(146, 159, 216, .15);
+    padding: 2rem 2rem;
+    display: flex;
+    gap: 2rem;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin: 1rem 0;
+}
+
+/* ===== СПЕЦИФИЧЕСКИЕ СЕКЦИИ ===== */
+#popular {
+    flex-direction: row;
+}
+
+#popular img {
+    width: 20vw;
+    height: 20vw;
+}
+
+#aboutus {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+#aboutus img {
+    float: right;
+    width: auto;
+    height: 25rem;
+}
+
+#contest {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: auto;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+#contest article {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    background-color: rgb(146, 159, 216, .15);
+    padding: 1rem;
+    height: 100%;
+    transition: all .5s ease-in-out;
+}
+
+#contest article img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+}
+
+#contest article:hover {
+    scale: 1.05;
+    background-color: rgba(146, 159, 216, 0.418);
+    box-shadow: 0 0 20px 10px rgb(146, 159, 216, .15);
+}
+
+#search {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+}
+
+#reviews {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#reviews img, .pfp {
+    border-radius: 300px;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+#reviews article {
+    gap: .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 380px;
+    max-height: 400px;
+    background-color: rgb(146, 159, 216, .15);
+    padding: 1rem;
+    height: 100%;
+    transition: all .5s ease-in-out;
+    opacity: .6;
+}
+
+#reviews p {
+    font-size: 1rem;
+}
+
+#reviews a {
+    color: aliceblue;
+}
+
+#reviews article:nth-child(3) {
+    scale: 1.1;
+    margin: 1rem;
+    opacity: 1;
+}
+
+#reviews article:nth-child(3):hover {
+    background-color: rgba(146, 159, 216, 0.418);
+    box-shadow: 0 0 20px 10px rgb(146, 159, 216, .15);
+}
+
+#autorisation {
+    gap: 1.5rem;
+}
+
+#check {
+    width: fit-content;
+    margin: 0 .5rem;
+}
+.schedule {
+    display: grid;
+    grid-template-columns: auto repeat(12, 1fr);
+    gap: .5rem;
+    background-color: rgba(146, 159, 216, 0.192); /* Цвет фона сетки */
+    padding: 10px; /* Отступ для видимости фона */
+    border-radius: 4px;
+}
+
+.schedule > * {
+    background-color:  rgb(13, 13, 20); /* Белый фон всех ячеек */
+    padding: 10px;
+    text-align: center;
+    border-radius: 2px;
+}
+.schedule h4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 100%;
+}
+.slot {
+    opacity: .5;
+}
+
+.competition{
+    gap: 2rem;
+}
+
+.competition article{
+    flex-direction: row;
+    gap: 2rem;
+}
+
+/* ===== ФУТЕР ===== */
+footer {
+    background-color: rgb(146, 159, 216, .15);
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 250px 3rem;
+}
+
+footer nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .5rem;
+}
+
+footer div {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+/* ===== СПЕЦИАЛЬНЫЕ ЭЛЕМЕНТЫ ===== */
+.arrow {
+    background-image: url(img/curved-arrow-icon-icon_1076610-82721-Photoroom.png);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-origin: content-box;
+    padding: 10px;
+    width: 50px;
+    height: 50px;
+    border: 0;
+    cursor: pointer;
+    border-radius: 30px;
+    background-color: aliceblue;
+    transition: all .3s ease-in-out;
+}
+
+.arrow:hover {
+    box-shadow: 0 0 17px rgba(240, 248, 255, 0.76);
+    scale: 1.1;
+}
+
+.planet,
+.planet2,
+.planet3 {
+    position: absolute;
+    right: -300px;
+    top: 17rem;
+    z-index: -1;
+    width: 700px;
+    height: auto;
+    opacity: .6;
+}
+
+.planet2 {
+    top: 75rem;
+    right: 1550px;
+}
+
+.planet3 {
+    top: 160rem;
+}
+
+/* ===== АНИМАЦИИ ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+/* ===== СВЕТЛАЯ ТЕМА ===== */
+.light {
+    background-color: aliceblue;
+    color: rgb(29, 34, 53);
+}
+
+.light header {
+    background-color: aliceblue;
+}
+
+.light a,
+.light p {
+    color: rgb(29, 34, 53);
+    font-weight: 500;
+}
+
+.light input,
+.light button {
+    background-color: rgb(29, 34, 53);
+    color: aliceblue;
+}
+
+.light .arrow {
+    filter: invert(1);
+    background-color: antiquewhite;
+}
+
+.light .container,
+.light #contest article,
+.light #reviews article {
+    background-color: rgba(134, 146, 201, 0.651);
+}
+
+.light #reviews a {
+    color: rgb(29, 34, 53);
+}
